@@ -1,0 +1,33 @@
+
+1. Open VS Code Terminal
+
+2. Create Project Folder
+
+mkdir bootstrap-sass-project
+
+3. Move Inside Folder
+
+cd bootstrap-sass-project
+
+4. Initialize npm
+
+npm init -y
+
+5. Install Bootstrap and Sass
+
+npm install bootstrap sass
+
+6. Create SCSS Folder
+
+scss/style.scss
+
+7. Import Bootstrap
+
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+8. Compile Sass
+
+npx sass scss/style.scss style.css
+
+9. Link style.css in HTML
+
